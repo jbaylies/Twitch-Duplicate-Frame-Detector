@@ -53,13 +53,13 @@ uv run twitch_dupe_detect.py https://www.twitch.tv/channel
 
 ```bash
 # Analyse 15 seconds of a stream (default is 10)
-uv run --with streamlink twitch_dupe_detect.py https://www.twitch.tv/xlr8 --duration 15
+uv run --with streamlink twitch_dupe_detect.py https://www.twitch.tv/channel --duration 15
 
 # Request a specific quality
-uv run --with streamlink twitch_dupe_detect.py https://www.twitch.tv/xlr8 --quality 1080p60
+uv run --with streamlink twitch_dupe_detect.py https://www.twitch.tv/channel --quality 1080p60
 
 # Disable internal scaling (analyse at full resolution)
-uv run --with streamlink twitch_dupe_detect.py https://www.twitch.tv/xlr8 --no-scaling
+uv run --with streamlink twitch_dupe_detect.py https://www.twitch.tv/channel --no-scaling
 ```
 ---
 
